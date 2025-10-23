@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BANDITS Barbería - Estilo Urbano y Profesional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-logo">
+            <span class="primary">BANDITS</span>
+            <span class="secondary">BARBERÍA</span>
+        </div>
+        <div class="scissors-spinner">
+            <i class="fas fa-cut"></i>
+        </div>
+        <div class="loader-progress">
+            <div class="loader-progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-cut"></i>
+                BANDITS
+            </a>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#gallery">Galería</a></li>
+                    <li><a href="#appointment">Turnos</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section con Video -->
+    <section class="hero" id="home">
+        <!-- Video de fondo -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="web.mp4" type="video/mp4">
+            <source src="barberia-video.webm" type="video/webm">
+            Tu navegador no soporta el elemento de video.
+        </video>
+        
+        <!-- Overlay para mejor legibilidad -->
+        <div class="video-overlay"></div>
+        
+        <!-- Contenido sobre el video -->
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>BANDITS BARBERÍA</h1>
+                <p>Estilo urbano y profesional para el hombre moderno</p>
+            </div>
+            <a href="#appointment" class="btn">Sacar Turno</a>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Sobre Nosotros</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>BANDITS Barbería nació en 2015 con la visión de ofrecer un espacio donde el estilo clásico se fusiona con las tendencias urbanas modernas. Nuestro equipo de barberos profesionales está dedicado a brindar el mejor servicio y atención personalizada.</p>
+                    <p>Creemos que cada corte de cabello es una expresión de personalidad, por lo que nos tomamos el tiempo para entender tus preferencias y ofrecerte el look que mejor se adapte a tu estilo de vida.</p>
+                    <p>En BANDITS, no solo te vas con un corte impecable, sino con una experiencia que te hará volver.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Interior de la barbería">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                <!-- Los servicios se cargarán dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2>Nuestros Trabajos</h2>
+            <div class="gallery-grid">
+                <!-- Las imágenes de la galería se cargarán dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Turnos -->
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <h2>Sacar Turno</h2>
+            <form class="appointment-form" id="appointmentForm">
+                <div class="form-group">
+                    <label for="service">Servicio</label>
+                    <select class="form-control" id="service" required>
+                        <option value="">Selecciona un servicio</option>
+                        <!-- Las opciones se cargarán dinámicamente con JavaScript -->
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Fecha</label>
+                        <input type="date" class="form-control" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Hora</label>
+                        <select class="form-control" id="time" required disabled>
+                            <option value="">Primero selecciona una fecha</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Horarios disponibles para la fecha seleccionada:</label>
+                    <div class="time-slots-container" id="timeSlots">
+                        <p>Selecciona una fecha para ver los horarios disponibles</p>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" class="form-control" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" class="form-control" id="phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email (opcional)</label>
+                    <input type="email" class="form-control" id="email">
+                </div>
+                <button type="submit" class="btn" id="submitBtn" disabled>Confirmar Turno</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Av. Leandro N. Alem 3697📍</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+54 9 3764-893454</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@banditsbarberia.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>AM: 9:30 - 12:30<br>PM: 17:30 - 21:30</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3539.996422674909!2d-55.9147852!3d-27.3626636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9457be226506a7f9%3A0x97b72965ec8354ef!2sAv.%20Leandro%20N.%20Alem%203697%2C%20N3300PRR%20Posadas%2C%20Misiones!5e0!3m2!1ses-419!2sar!4v1698765432100" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">BANDITS</div>
+            <p>&copy; 2023 BANDITS Barbería. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Términos y Condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Panel de Administración -->
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-container">
+            <div class="close-admin" id="closeAdmin">
+                <i class="fas fa-times"></i>
+            </div>
+            <h2>Panel de Administración</h2>
+            <div class="admin-tabs">
+                <div class="admin-tab active" data-tab="appointments">Turnos</div>
+                <div class="admin-tab" data-tab="services">Servicios</div>
+                <div class="admin-tab" data-tab="schedule">Horarios</div>
+            </div>
+            <div class="admin-content active" id="appointmentsTab">
+                <h3>Turnos Programados</h3>
+                <div class="appointments-list" id="appointmentsList">
+                    <!-- Los turnos se cargarán dinámicamente con JavaScript -->
+                </div>
+            </div>
+            <div class="admin-content" id="servicesTab">
+                <h3>Gestión de Servicios</h3>
+                <form id="serviceForm">
+                    <div class="form-group">
+                        <label for="serviceName">Nombre del servicio</label>
+                        <input type="text" class="form-control" id="serviceName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="serviceDescription">Descripción</label>
+                        <textarea class="form-control" id="serviceDescription" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="servicePrice">Precio</label>
+                        <input type="number" class="form-control" id="servicePrice" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="serviceImage">URL de la imagen</label>
+                        <input type="text" class="form-control" id="serviceImage" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="serviceDuration">Duración (minutos)</label>
+                        <input type="number" class="form-control" id="serviceDuration" value="30" required>
+                    </div>
+                    <button type="submit" class="btn">Agregar Servicio</button>
+                </form>
+                <div class="services-list" id="adminServicesList">
+                    <!-- Los servicios se cargarán dinámicamente con JavaScript -->
+                </div>
+            </div>
+            <div class="admin-content" id="scheduleTab">
+                <h3>Configuración de Horarios</h3>
+                <div class="form-group">
+                    <label>Duración de turnos (minutos):</label>
+                    <input type="number" class="form-control" id="slotDuration" value="30" min="15" max="60" step="15">
+                </div>
+                <div class="form-group">
+                    <label>Horario de atención:</label>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Hora de apertura</label>
+                            <input type="time" class="form-control" id="openTime" value="09:00">
+                        </div>
+                        <div class="form-group">
+                            <label>Hora de cierre</label>
+                            <input type="time" class="form-control" id="closeTime" value="20:00">
+                        </div>
+                    </div>
+                </div>
+                <button class="btn" id="saveSchedule">Guardar Configuración</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
